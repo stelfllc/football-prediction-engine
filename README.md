@@ -1,8 +1,8 @@
-# NFL Prediction Engine
+# Football Prediction Engine
 
 Automated NFL game prediction pipeline — weekly picks, self-graded accuracy ledger.
 
-![CI](https://github.com/stelfllc/nfl-prediction-engine/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/stelfllc/football-prediction-engine/actions/workflows/ci.yml/badge.svg)
 
 Data: [nflverse](https://github.com/nflverse) via `nfl_data_py`. In active development — see roadmap below.
 

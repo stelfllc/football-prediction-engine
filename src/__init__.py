@@ -1,1 +1,1 @@
-"""NFL Prediction Engine — weekly picks, self-graded."""
+"""Football Prediction Engine — weekly picks, self-graded."""
